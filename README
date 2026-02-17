@@ -1,0 +1,16 @@
+Project Overview
+
+This project is the Net Banking Web Application Frontend, built using Flutter Web.
+The application provides a secure login interface and integrates with backend services for:
+User identification
+Authentication
+Session management
+Fetching user details
+
+
+🛠 Tech Stack
+Flutter (Web)
+Dart
+Riverpod (State Management)
+HTTP Client (API Integration)
+RESTful API Communication
